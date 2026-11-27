@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sala giochi</title>
+<link rel="stylesheet" href="css/style.css">
+<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js"}}</script>
+</head>
+<body>
+<main>
+<h1>Sala giochi</h1>
+<p class="sub">Giochi da browser, senza installare niente. Scegli un titolo e inizia a giocare.</p>
+<div class="grid" id="grid"></div>
+<footer>Mini versioni originali, ispirate ai titoli classici, in 2D e 3D (Three.js). Tutto gira nel browser, senza server.</footer>
+</main>
+<dialog id="dlg">
+<div class="top"><h3 id="gt"></h3><button class="x" id="cl">Chiudi</button></div>
+<p id="gh"></p>
+<canvas id="cv"></canvas>
+<p id="hud"></p>
+</dialog>
+<script src="js/main.js"></script>
+<script src="js/games2d.js"></script>
+<script type="module" src="js/games3d.js"></script>
+</body>
+</html>
